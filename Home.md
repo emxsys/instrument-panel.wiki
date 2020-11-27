@@ -8,7 +8,7 @@ sudo apt-get update
 sudo apt-get upgrade
 ```
 
-### Step 2: Install Allegro5
+### Step 2: Install Allegro5 (to satisfy dependencies)
 
 ```bash
 sudo apt-get install liballegro5-dev
